@@ -1,0 +1,58 @@
+canonical_identifier: bkk:krp/KR6o0027/X/v1
+canonical_location: https://kanripo.org/bkk/KR6o0027/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 因明入正理論集解
+  identifiers:
+    krp: KR6o0027
+    cbeta: X53n0857
+    cbeta_old_id: X53n0857
+    authorityid: CA0003765
+    json_key: X0857
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X53/X53n0857.xml
+    old_id: X53n0857
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6o0027_000-X.yaml, hash: 'sha256:bf1740f87efed8c5113636e3b5217459911114c476eba8c37872e99e5a3e579f'}
+  - {seq: 1, filename: KR6o0027_001-X.yaml, hash: 'sha256:ec9654acc92383317c144180565ae9edc15ea0705e3297f6c01b17acff86b8bf'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6o0027_000-X.markers.yaml, hash: 'sha256:9db28dc339c4b212259d43e41719e5863eb6432a34ccc4ad25064a83ee78b0ea'}
+  - {seq: 1, role: markers, filename: assets/KR6o0027_001-X.markers.yaml, hash: 'sha256:4c4c27c694cc3bfbb606432d8d80490350837f9b266d42656cd38cf5c4777c8b'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6o0027_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 857-A 因明入正理論集解自序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6o0027_X_000-mulu-2
+    span:
+    - front
+    - 877
+    - 877
+  label: 因明入正理論集解
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6o0027_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 18099
+  label: 因明入正理論
+  type: juan
+  level: 1
+hash: sha256:6d57112190d155b07e98f40288e838e5006d1750cb12e5353bc3e474fdcd687c
