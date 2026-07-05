@@ -21,11 +21,11 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6o0027_000.yaml, hash: 'sha256:e82da5b7672cffd45bcccb01c6c96b2292adb1d4764e624899a1cd60cd7c7d3f'}
-  - {seq: 1, filename: KR6o0027_001.yaml, hash: 'sha256:3d0b7b1a44a8173455996a4df50a25aa765207001e941e50b3b43a1b2c3bebe4'}
+  - {seq: 0, filename: KR6o0027_000.yaml, hash: 'sha256:bf1740f87efed8c5113636e3b5217459911114c476eba8c37872e99e5a3e579f'}
+  - {seq: 1, filename: KR6o0027_001.yaml, hash: 'sha256:ec9654acc92383317c144180565ae9edc15ea0705e3297f6c01b17acff86b8bf'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6o0027_000.markers.yaml, hash: 'sha256:caa17b8efb60c3d9e2fcdfb3f0c19afe7978bb65ebbbddbe34b57600f525490f'}
-  - {seq: 1, role: markers, filename: assets/KR6o0027_001.markers.yaml, hash: 'sha256:752f027995dfb7a72f26c0a496dffc5fe24628271ab890091a6500745de41afe'}
+  - {seq: 0, role: markers, filename: assets/KR6o0027_000.markers.yaml, hash: 'sha256:5d5f18988ddb461564904cdb630082434b505c0fc9d82f541250269223e281cb'}
+  - {seq: 1, role: markers, filename: assets/KR6o0027_001.markers.yaml, hash: 'sha256:2c1f091485e90b154f8ce5abedd3871c953d2ab10c405802448055bdfe346b03'}
 table_of_contents:
 - ref:
     seq: 0
@@ -57,7 +57,4 @@ table_of_contents:
   label: 因明入正理論
   type: juan
   level: 1
-hash: sha256:467ef06711954014aab4e4a142cf369a9f8646853abda5e68d369221cf17d89b
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:0b3884b203b745914794cc57ed058e781916f403a8790ccdbe06f0689e48fe0c
