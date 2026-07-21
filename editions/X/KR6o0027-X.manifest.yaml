@@ -19,17 +19,17 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6o0027_000-X.yaml, hash: 'sha256:bf1740f87efed8c5113636e3b5217459911114c476eba8c37872e99e5a3e579f'}
+  - {seq: 0, filename: KR6o0027_000-X.yaml, hash: 'sha256:7c1a4b0b2ca7da7595561aadd4f12e6b4985ff385e89288f05b222c38388b80f'}
   - {seq: 1, filename: KR6o0027_001-X.yaml, hash: 'sha256:ec9654acc92383317c144180565ae9edc15ea0705e3297f6c01b17acff86b8bf'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6o0027_000-X.markers.yaml, hash: 'sha256:9db28dc339c4b212259d43e41719e5863eb6432a34ccc4ad25064a83ee78b0ea'}
+  - {seq: 0, role: markers, filename: assets/KR6o0027_000-X.markers.yaml, hash: 'sha256:65a93deaaada15ad76db7ce2d312b1a2bf62c342fb2a2def92aee58d18b40fcf'}
   - {seq: 1, role: markers, filename: assets/KR6o0027_001-X.markers.yaml, hash: 'sha256:4c4c27c694cc3bfbb606432d8d80490350837f9b266d42656cd38cf5c4777c8b'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6o0027_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 857-A 因明入正理論集解自序
@@ -39,7 +39,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6o0027_X_000-mulu-2
     span:
-    - front
+    - body
     - 877
     - 877
   label: 因明入正理論集解
@@ -55,4 +55,4 @@ table_of_contents:
   label: 因明入正理論
   type: juan
   level: 1
-hash: sha256:6d57112190d155b07e98f40288e838e5006d1750cb12e5353bc3e474fdcd687c
+hash: sha256:348d3b8325224153f64797de4162cbdfeb6d50606a3218f26dbf5b228c0a493f
